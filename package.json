@@ -8,15 +8,11 @@
     "dev": "nodemon --exec \"node -r @swc-node/register src/index.ts\" --ext ts,json"
   },
   "devDependencies": {
-    "@swc-node/register": "^1.12.1",
-    "@swc/cli": "^0.8.1",
-    "@swc/core": "^1.15.46",
     "@types/common-tags": "^1.8.4",
     "@types/ms": "^2.1.0",
     "@types/node": "^24.13.3",
     "@types/node-schedule": "^2.1.8",
     "nodemon": "^3.1.14",
-    "tsc-alias": "^1.9.1",
     "typescript": "^5.9.3"
   },
   "dependencies": {
@@ -70,7 +66,6 @@
   },
   "trustedDependencies": [
     "@firebase/util",
-    "@swc/core",
     "protobufjs"
   ]
 }
